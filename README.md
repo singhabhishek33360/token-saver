@@ -10,33 +10,47 @@ What it does: once imported, the AI follows these rules in every chat, which mea
 
 ## Quick start
 
-Open [`instructions/token-saver.md`](instructions/token-saver.md), copy **Variant A (Balanced)**, and paste it into your AI's custom instructions using the steps below.
+Open [`instructions/token-saver.md`](instructions/token-saver.md), copy the **Medium** level, and paste it into your AI's custom instructions using the steps below.
 
-## Pick a variant
+## The saving dial: pick a level
 
-| Variant | Best for |
-|---|---|
-| **A: Balanced** (recommended) | Everyday use. Short, but still friendly and clear. |
-| **B: Max Saver** | Smallest possible replies. Terse, bullet-style. |
-| **C: Quick copy-paste** | One paragraph. Fits anywhere, even small instruction boxes. |
+| Level | Saves | Feels like |
+|---|---|---|
+| **Max** | The most | Very short, bullet-style answers |
+| **Medium** (recommended) | A lot | Concise, still friendly |
+| **Light** | Some | Normal answers with the waste trimmed |
+
+### How to pick
+
+Think about how much usage you have and how long it has to last:
+
+- **Lots of work in a short time, or almost out of usage** (say, one intense hour): pick **Max**. It squeezes every reply.
+- **A normal working day:** pick **Medium**.
+- **Usage spread over a long day** (say, 10 hours of light use) **or you just want less fluff:** pick **Light**.
+
+You can switch any time by replacing the pasted block with another level.
+
+**Note:** the dial is a level you choose, not a timer. Imported instructions are plain text, so they can't count hours or change level by themselves. Set the level that fits your session, and change it when your situation changes.
+
+There is also a one-line quick version (Medium) for small instruction boxes.
 
 ## How to import
 
 ### ChatGPT
 1. Open **Settings > Personalization > Custom Instructions** (called "Customize ChatGPT" in some versions).
-2. Paste the variant into the box that asks how ChatGPT should respond.
+2. Paste the level into the box that asks how ChatGPT should respond.
 3. Save. It applies to new chats.
 
 ### Claude
 Choose one:
-- **Project:** create or open a Project, open its **instructions** (custom instructions), paste the variant, save. Applies to every chat in that Project.
-- **Style:** in a chat, open the style menu, choose **Create & edit styles**, then create a custom style and paste the variant as its description. Pick that style whenever you want short answers.
+- **Project:** create or open a Project, open its **instructions** (custom instructions), paste the level, save. Applies to every chat in that Project.
+- **Style:** in a chat, open the style menu, choose **Create & edit styles**, then create a custom style and paste the level as its description. Pick that style whenever you want short answers.
 - **Profile preferences:** **Settings > Profile**, paste into the personal preferences box to apply it everywhere.
 
 ### Gemini
 Choose one:
-- **Gem:** go to **Gems > New Gem**, paste the variant into the **Instructions** field, save, and chat with that Gem.
-- **Saved info:** **Settings > Saved info**, add the variant as a new entry so Gemini applies it across chats.
+- **Gem:** go to **Gems > New Gem**, paste the level into the **Instructions** field, save, and chat with that Gem.
+- **Saved info:** **Settings > Saved info**, add the level as a new entry so Gemini applies it across chats.
 
 Menu names change over time. If a menu has moved, look for "custom instructions", "personalization", "preferences" or "instructions" in the app's settings.
 
